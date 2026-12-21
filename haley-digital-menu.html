@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#171326" />
+<title>Haley | Digital Menu</title>
+<style>
+:root{--bg:#100f1a;--panel:#1b1a2b;--panel2:#211f35;--purple:#a98bff;--blue:#91cfff;--text:#f4f2ff;--muted:#b9b6cf;--line:rgba(178,155,255,.25)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#30234d 0,transparent 32rem),radial-gradient(circle at 100% 50%,#172e49 0,transparent 28rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1060px,92%);margin:auto}.top{padding:28px 0 16px;display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;letter-spacing:.12em;font-size:.82rem;color:var(--blue)}.nav{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.nav a:hover{color:var(--blue)}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:700}.hero h1{font-size:clamp(3.7rem,10vw,7.2rem);line-height:.95;margin:14px 0 18px;letter-spacing:-.07em;background:linear-gradient(100deg,#c3aaff,#8fcfff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:490px;font-size:1.05rem}.tagrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.tag{border:1px solid var(--line);border-radius:99px;padding:7px 13px;color:#d9d5ef;font-size:.83rem;background:#ffffff08}.art{min-height:280px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#a98bff20,#91cfff12),var(--panel);display:grid;place-items:center;position:relative;overflow:hidden}.art:before,.art:after{content:"";position:absolute;border:1px solid #b9a5ff55;border-radius:50%;width:250px;height:250px}.art:after{width:330px;height:330px;border-color:#91cfff44}.art-icons{z-index:1;display:flex;gap:22px;align-items:center;font-size:3.4rem}.art-icons span{filter:drop-shadow(0 8px 18px #0008)}
+section{padding:28px 0 44px}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:18px}.section-head h2{font-size:1.55rem;margin:0;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:.9rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:23px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#ffffff08,#ffffff03);min-height:170px}.icon{font-size:1.5rem}.card h3{margin:12px 0 5px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.92rem}.feature{display:grid;grid-template-columns:1fr 1fr;gap:16px}.feature .card{min-height:unset}.list{list-style:none;padding:0;margin:12px 0 0}.list li{padding:9px 0;border-bottom:1px solid #ffffff12;color:#dedbed}.list li:last-child{border:0}.list li:before{content:'✦';color:var(--blue);margin-right:10px}
+.cta{margin:18px 0 64px;padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(110deg,#a98bff20,#91cfff16);display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0 0 4px}.cta p{margin:0;color:var(--muted)}.button{display:inline-block;padding:11px 18px;border-radius:99px;background:linear-gradient(100deg,var(--purple),var(--blue));color:#171326;font-weight:800;font-size:.9rem;white-space:nowrap}footer{border-top:1px solid #ffffff14;padding:22px 0 34px;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:720px){.nav{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;padding:54px 0 38px;gap:24px}.art{min-height:190px}.grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:5px}.cta{align-items:flex-start;flex-direction:column}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a class="brand" href="#home">HALEY / DIGITAL MENU</a><nav class="nav"><a href="#about">About</a><a href="#interests">Interests</a><a href="#menu">Menu</a></nav></header>
+<main class="wrap" id="home">
+  <div class="hero">
+    <div><div class="eyebrow">A little bit about me</div><h1>Haley.</h1><p>Welcome to my corner of the internet. A mix of softball, Roblox, gaming, and all the little things I love.</p><div class="tagrow"><span class="tag">🥎 Softball</span><span class="tag">◩ Roblox</span><span class="tag">♡ Cute details</span></div></div>
+    <div class="art" aria-label="Softball and gaming themed artwork"><div class="art-icons"><span>🥎</span><span style="color:#b9a5ff">◩</span><span>🎮</span></div></div>
+  </div>
+  <section id="about"><div class="section-head"><h2>About Haley</h2><p>Get to know me</p></div><div class="card"><p>Hi, I’m Haley. I love playing softball, spending time on Roblox, gaming, and finding cute things that match my style. Thanks for stopping by!</p></div></section>
+  <section id="interests"><div class="section-head"><h2>What I’m into</h2><p>My favorite things</p></div><div class="grid">
+    <article class="card"><div class="icon">🥎</div><h3>Softball</h3><p>Game days, team energy, and everything softball.</p></article>
+    <article class="card"><div class="icon">◩</div><h3>Roblox</h3><p>Playing, exploring, and creating new experiences.</p></article>
+    <article class="card"><div class="icon">🎮</div><h3>Gaming & more</h3><p>Fun games, good vibes, and time with friends.</p></article>
+  </div></section>
+  <section id="menu"><div class="section-head"><h2>The menu</h2><p>A quick look at my page</p></div><div class="feature">
+    <article class="card"><h3>What you’ll find</h3><ul class="list"><li>Roblox favorites & gaming</li><li>Softball moments</li><li>Cute edits and inspiration</li><li>Random updates and fun</li></ul></article>
+    <article class="card"><h3>The vibe</h3><ul class="list"><li>Lavender and light blue</li><li>Clean, simple style</li><li>Soft details, not overdone</li><li>Always something new</li></ul></article>
+  </div></section>
+  <div class="cta"><div><h2>Thanks for stopping by.</h2><p>Stay awhile and enjoy the page. — Haley ♡</p></div><a class="button" href="#home">Back to top ↑</a></div>
+</main>
+<footer class="wrap"><span>© Haley · Digital Menu</span><span>Made with a little purple & blue.</span></footer>
+</body>
+</html>
